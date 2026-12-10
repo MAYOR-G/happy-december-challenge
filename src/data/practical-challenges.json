@@ -1,0 +1,63 @@
+{
+  "challenges": {
+    "9-12": {
+      "ageGroup": "9-12",
+      "ageLabel": "Ages 9 – 12",
+      "groupName": "Junior Innovators",
+      "trackTitle": "AI Image Creation Challenge",
+      "headline": "Create an Original AI Image",
+      "brief": "Use your AI image tool to turn a detailed written prompt into one vivid, original picture.",
+      "goalNote": "Show how clearly you can describe an idea so the AI brings your imagination to life.",
+      "focusPoints": [
+        {
+          "title": "Who or What",
+          "detail": "Name the main character, object, or scene clearly."
+        },
+        {
+          "title": "Where & Action",
+          "detail": "Describe the setting, time of day, and what is happening."
+        },
+        {
+          "title": "Art Style & Colors",
+          "detail": "Pick a look such as 3D animation, digital painting, or illustration."
+        },
+        {
+          "title": "Fun Details",
+          "detail": "Add specific details like clothing, lighting, or expressions."
+        }
+      ],
+      "stageNote": "Judges will review prompt clarity, creativity, and final image quality live on stage.",
+      "defaultTimerSeconds": 900
+    },
+    "13-19": {
+      "ageGroup": "13-19",
+      "ageLabel": "Ages 13 – 19",
+      "groupName": "Teen Innovators",
+      "trackTitle": "Single-Page Business Website Challenge",
+      "headline": "Build a Single-Page Business Website",
+      "brief": "Choose any business idea of your choice and prompt an AI tool to design and build a clean, single-page website for it.",
+      "goalNote": "Demonstrate strong prompt structure, clear business storytelling, and clean page layout.",
+      "focusPoints": [
+        {
+          "title": "Business & Audience",
+          "detail": "Define the business name, what it offers, and who it serves."
+        },
+        {
+          "title": "Clear Hero Section",
+          "detail": "Open with a strong headline, short pitch, and primary action button."
+        },
+        {
+          "title": "Structured Sections",
+          "detail": "Include key offerings, benefits or pricing, and contact details on one page."
+        },
+        {
+          "title": "Prompt Precision",
+          "detail": "Guide colors, typography, layout, and tone through clear instructions."
+        }
+      ],
+      "stageNote": "Judges will evaluate prompt structure, layout clarity, and website completeness live on stage.",
+      "defaultTimerSeconds": 1200
+    }
+  },
+  "timerPresetsSeconds": [600, 900, 1200, 1800]
+}

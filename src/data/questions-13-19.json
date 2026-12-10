@@ -1,0 +1,512 @@
+[
+  {
+    "id": 1,
+    "part": "Apps, Categories & Ownership",
+    "category": "Design & Productivity",
+    "iconKey": "palette",
+    "question": "Which of the following apps is commonly used to create graphics, posters, presentations, and social media designs?",
+    "options": {
+      "A": "Instagram",
+      "B": "Canva",
+      "C": "Spotify",
+      "D": "WhatsApp"
+    },
+    "correctOption": "B",
+    "correctAnswerText": "Canva",
+    "reinforcingFact": "Canva is the popular design platform used to create graphics, posters, presentations, and social media content.",
+    "wrongFeedback": "Not quite! Canva is the popular design platform used to create graphics, posters, presentations, and social media content."
+  },
+  {
+    "id": 2,
+    "part": "Apps, Categories & Ownership",
+    "category": "Communication Apps",
+    "iconKey": "message-circle",
+    "question": "Which app is primarily used for instant messaging, voice calls, and video calls?",
+    "options": {
+      "A": "WhatsApp",
+      "B": "Pinterest",
+      "C": "Spotify",
+      "D": "Canva"
+    },
+    "correctOption": "A",
+    "correctAnswerText": "WhatsApp",
+    "reinforcingFact": "WhatsApp is the messaging app designed for instant chats, voice calls, and video calls.",
+    "wrongFeedback": "Good try! WhatsApp is the messaging app designed for instant chats, voice calls, and video calls."
+  },
+  {
+    "id": 3,
+    "part": "Apps, Categories & Ownership",
+    "category": "Social Media",
+    "iconKey": "camera",
+    "question": "Which app is widely used for sharing photos, short videos, Stories, and Reels?",
+    "options": {
+      "A": "LinkedIn",
+      "B": "Instagram",
+      "C": "Google Drive",
+      "D": "Zoom"
+    },
+    "correctOption": "B",
+    "correctAnswerText": "Instagram",
+    "reinforcingFact": "Instagram is the social media app built around sharing photos, Stories, and short Reels.",
+    "wrongFeedback": "Almost! Instagram is the social media app built around sharing photos, Stories, and short Reels."
+  },
+  {
+    "id": 4,
+    "part": "Apps, Categories & Ownership",
+    "category": "Audio Streaming",
+    "iconKey": "music",
+    "question": "Which app is popular for streaming music and podcasts?",
+    "options": {
+      "A": "Netflix",
+      "B": "SoundCloud",
+      "C": "Spotify",
+      "D": "Telegram"
+    },
+    "correctOption": "C",
+    "correctAnswerText": "Spotify",
+    "reinforcingFact": "Spotify is one of the world's leading apps for streaming music playlists and podcasts.",
+    "wrongFeedback": "Close! Spotify is one of the world's leading apps for streaming music playlists and podcasts."
+  },
+  {
+    "id": 5,
+    "part": "Apps, Categories & Ownership",
+    "category": "Career & Networking",
+    "iconKey": "briefcase",
+    "question": "Which social media platform is mainly designed for professional networking and career opportunities?",
+    "options": {
+      "A": "TikTok",
+      "B": "LinkedIn",
+      "C": "Snapchat",
+      "D": "Pinterest"
+    },
+    "correctOption": "B",
+    "correctAnswerText": "LinkedIn",
+    "reinforcingFact": "LinkedIn is the professional networking platform where people build CVs, connect with companies, and find jobs.",
+    "wrongFeedback": "Not that one! LinkedIn is the professional networking platform where people build CVs, connect with companies, and find jobs."
+  },
+  {
+    "id": 6,
+    "part": "Apps, Categories & Ownership",
+    "category": "Navigation Apps",
+    "iconKey": "map-pin",
+    "question": "Which app helps users find locations, navigate roads, and get real-time traffic directions?",
+    "options": {
+      "A": "Google Maps",
+      "B": "Google Photos",
+      "C": "Google Docs",
+      "D": "Google Meet"
+    },
+    "correctOption": "A",
+    "correctAnswerText": "Google Maps",
+    "reinforcingFact": "Google Maps is the navigation app that provides GPS directions, routes, and live traffic updates.",
+    "wrongFeedback": "Good try! Google Maps is the navigation app that provides GPS directions, routes, and live traffic updates."
+  },
+  {
+    "id": 7,
+    "part": "Apps, Categories & Ownership",
+    "category": "Data & Productivity",
+    "iconKey": "table",
+    "question": "Which Microsoft application is primarily used for spreadsheets, formulas, and data analysis?",
+    "options": {
+      "A": "Microsoft Word",
+      "B": "PowerPoint",
+      "C": "Microsoft Excel",
+      "D": "Outlook"
+    },
+    "correctOption": "C",
+    "correctAnswerText": "Microsoft Excel",
+    "reinforcingFact": "Microsoft Excel is the spreadsheet tool used for organizing numbers, formulas, charts, and data analysis.",
+    "wrongFeedback": "Not quite! Microsoft Excel is the spreadsheet tool used for organizing numbers, formulas, charts, and data analysis."
+  },
+  {
+    "id": 8,
+    "part": "Apps, Categories & Ownership",
+    "category": "App Categories",
+    "iconKey": "webcam",
+    "question": "Which of the following is NOT a video-conferencing application?",
+    "options": {
+      "A": "Zoom",
+      "B": "Google Meet",
+      "C": "Spotify",
+      "D": "Microsoft Teams"
+    },
+    "correctOption": "C",
+    "correctAnswerText": "Spotify",
+    "reinforcingFact": "Zoom, Google Meet, and Microsoft Teams are all video-conferencing apps, whereas Spotify is a music-streaming app.",
+    "wrongFeedback": "Nice try! Zoom, Google Meet, and Microsoft Teams are all video-conferencing apps, whereas Spotify is a music-streaming app."
+  },
+  {
+    "id": 9,
+    "part": "Apps, Categories & Ownership",
+    "category": "Cloud Storage",
+    "iconKey": "cloud",
+    "question": "What is the primary purpose of Google Drive?",
+    "options": {
+      "A": "Editing videos",
+      "B": "Storing, syncing, and sharing files in the cloud",
+      "C": "Streaming television",
+      "D": "Creating music playlists"
+    },
+    "correctOption": "B",
+    "correctAnswerText": "Storing, syncing, and sharing files in the cloud",
+    "reinforcingFact": "Google Drive is a cloud storage service used to save, organize, and share files online.",
+    "wrongFeedback": "Almost! Google Drive is a cloud storage service used to save, organize, and share files online."
+  },
+  {
+    "id": 10,
+    "part": "Apps, Categories & Ownership",
+    "category": "App Ownership",
+    "iconKey": "building-2",
+    "question": "Which parent company owns WhatsApp, Instagram, and Facebook?",
+    "options": {
+      "A": "Microsoft",
+      "B": "Meta",
+      "C": "Google",
+      "D": "Apple"
+    },
+    "correctOption": "B",
+    "correctAnswerText": "Meta",
+    "reinforcingFact": "Meta (formerly Facebook, Inc.) is the parent company behind WhatsApp, Instagram, and Facebook.",
+    "wrongFeedback": "Good guess, but Meta (formerly Facebook, Inc.) is the parent company behind WhatsApp, Instagram, and Facebook."
+  },
+  {
+    "id": 11,
+    "part": "Apps, Categories & Ownership",
+    "category": "Productivity Apps",
+    "iconKey": "file-text",
+    "question": "Which application is commonly used to create and edit text documents like reports and letters?",
+    "options": {
+      "A": "Microsoft Word",
+      "B": "Spotify",
+      "C": "Instagram",
+      "D": "Snapchat"
+    },
+    "correctOption": "A",
+    "correctAnswerText": "Microsoft Word",
+    "reinforcingFact": "Microsoft Word is a word-processing application built for writing and formatting documents.",
+    "wrongFeedback": "Not quite! Microsoft Word is a word-processing application built for writing and formatting documents."
+  },
+  {
+    "id": 12,
+    "part": "Apps, Categories & Ownership",
+    "category": "Creator & Editing",
+    "iconKey": "scissors",
+    "question": "Which app is popular for editing videos and adding captions or transitions for social media content?",
+    "options": {
+      "A": "CapCut",
+      "B": "Google Maps",
+      "C": "Gmail",
+      "D": "Excel"
+    },
+    "correctOption": "A",
+    "correctAnswerText": "CapCut",
+    "reinforcingFact": "CapCut is a widely used mobile and desktop video editor tailored for social media creators.",
+    "wrongFeedback": "Close! CapCut is a widely used mobile and desktop video editor tailored for social media creators."
+  },
+  {
+    "id": 13,
+    "part": "Apps, Categories & Ownership",
+    "category": "Visual Discovery",
+    "iconKey": "bookmark",
+    "question": "Which platform is widely used to discover, save, and organize visual ideas and mood boards?",
+    "options": {
+      "A": "Pinterest",
+      "B": "WhatsApp",
+      "C": "Zoom",
+      "D": "Microsoft Word"
+    },
+    "correctOption": "A",
+    "correctAnswerText": "Pinterest",
+    "reinforcingFact": "Pinterest is a visual discovery platform where users save and organize ideas onto boards.",
+    "wrongFeedback": "Not that one! Pinterest is a visual discovery platform where users save and organize ideas onto boards."
+  },
+  {
+    "id": 14,
+    "part": "Apps, Categories & Ownership",
+    "category": "E-Commerce",
+    "iconKey": "shopping-bag",
+    "question": "Which category of apps includes platforms like Jumia, Amazon, and Konga?",
+    "options": {
+      "A": "Health and Fitness Apps",
+      "B": "E-commerce and Shopping Apps",
+      "C": "Navigation Apps",
+      "D": "Music Apps"
+    },
+    "correctOption": "B",
+    "correctAnswerText": "E-commerce and Shopping Apps",
+    "reinforcingFact": "Platforms like Jumia and Amazon are E-commerce and Shopping Apps used for buying and selling goods online.",
+    "wrongFeedback": "Good try! Platforms like Jumia and Amazon are E-commerce and Shopping Apps used for buying and selling goods online."
+  },
+  {
+    "id": 15,
+    "part": "Apps, Categories & Ownership",
+    "category": "Video Streaming",
+    "iconKey": "clapperboard",
+    "question": "Which platform is widely used for streaming movies and television series online?",
+    "options": {
+      "A": "LinkedIn",
+      "B": "Netflix",
+      "C": "Google Drive",
+      "D": "Telegram"
+    },
+    "correctOption": "B",
+    "correctAnswerText": "Netflix",
+    "reinforcingFact": "Netflix is an on-demand video streaming service for movies, documentaries, and TV series.",
+    "wrongFeedback": "Almost! Netflix is an on-demand video streaming service for movies, documentaries, and TV series."
+  },
+  {
+    "id": 16,
+    "part": "Artificial Intelligence & Practical Applications",
+    "category": "AI Foundations",
+    "iconKey": "cpu",
+    "question": "What does AI stand for?",
+    "options": {
+      "A": "Automated Internet",
+      "B": "Artificial Intelligence",
+      "C": "Advanced Information",
+      "D": "Application Interface"
+    },
+    "correctOption": "B",
+    "correctAnswerText": "Artificial Intelligence",
+    "reinforcingFact": "AI stands for Artificial Intelligence—computer systems designed to perform tasks requiring human-like intelligence.",
+    "wrongFeedback": "Not quite! AI stands for Artificial Intelligence—computer systems designed to perform tasks requiring human-like intelligence."
+  },
+  {
+    "id": 17,
+    "part": "Artificial Intelligence & Practical Applications",
+    "category": "AI Tools",
+    "iconKey": "bot",
+    "question": "Which of these AI tools was developed by OpenAI to generate text, answer questions, and assist with coding and writing?",
+    "options": {
+      "A": "ChatGPT",
+      "B": "Google Maps",
+      "C": "Spotify",
+      "D": "WhatsApp"
+    },
+    "correctOption": "A",
+    "correctAnswerText": "ChatGPT",
+    "reinforcingFact": "ChatGPT is OpenAI's conversational AI tool used for writing, brainstorming, coding, and answering questions.",
+    "wrongFeedback": "Good try! ChatGPT is OpenAI's conversational AI tool used for writing, brainstorming, coding, and answering questions."
+  },
+  {
+    "id": 18,
+    "part": "Artificial Intelligence & Practical Applications",
+    "category": "Generative AI",
+    "iconKey": "wand-2",
+    "question": "Which of the following is an AI tool used to generate images from text prompts?",
+    "options": {
+      "A": "Google Sheets",
+      "B": "Midjourney",
+      "C": "Microsoft Excel",
+      "D": "Telegram"
+    },
+    "correctOption": "B",
+    "correctAnswerText": "Midjourney",
+    "reinforcingFact": "Midjourney is a popular generative AI tool that creates detailed artwork and images from text prompts.",
+    "wrongFeedback": "Almost! Midjourney is a popular generative AI tool that creates detailed artwork and images from text prompts."
+  },
+  {
+    "id": 19,
+    "part": "Artificial Intelligence & Practical Applications",
+    "category": "Prompt Engineering",
+    "iconKey": "terminal",
+    "question": "In AI, what is a \"prompt\"?",
+    "options": {
+      "A": "A computer virus",
+      "B": "An instruction, question, or input given to an AI system",
+      "C": "A power cable",
+      "D": "A social media account"
+    },
+    "correctOption": "B",
+    "correctAnswerText": "An instruction, question, or input given to an AI system",
+    "reinforcingFact": "A prompt is the instruction or input a user gives an AI system to guide its response.",
+    "wrongFeedback": "Not quite! A prompt is the instruction or input a user gives an AI system to guide its response."
+  },
+  {
+    "id": 20,
+    "part": "Artificial Intelligence & Practical Applications",
+    "category": "AI Concepts",
+    "iconKey": "languages",
+    "question": "Which branch of AI focuses on enabling computers to understand and generate human language?",
+    "options": {
+      "A": "Computer Graphics",
+      "B": "Natural Language Processing (NLP)",
+      "C": "Networking",
+      "D": "Database Management"
+    },
+    "correctOption": "B",
+    "correctAnswerText": "Natural Language Processing (NLP)",
+    "reinforcingFact": "Natural Language Processing (NLP) is the AI field focused on understanding and generating human language.",
+    "wrongFeedback": "Good guess, but Natural Language Processing (NLP) is the AI field focused on understanding and generating human language."
+  },
+  {
+    "id": 21,
+    "part": "Artificial Intelligence & Practical Applications",
+    "category": "AI Concepts",
+    "iconKey": "brain",
+    "question": "What is Machine Learning?",
+    "options": {
+      "A": "A process of printing books",
+      "B": "A field of AI that enables computers to learn patterns from data",
+      "C": "A method of repairing hardware",
+      "D": "A technique for boosting Wi-Fi signals"
+    },
+    "correctOption": "B",
+    "correctAnswerText": "A field of AI that enables computers to learn patterns from data",
+    "reinforcingFact": "Machine Learning allows computers to learn patterns from data and improve without being explicitly programmed for every rule.",
+    "wrongFeedback": "Not quite! Machine Learning allows computers to learn patterns from data and improve without being explicitly programmed for every rule."
+  },
+  {
+    "id": 22,
+    "part": "Artificial Intelligence & Practical Applications",
+    "category": "Generative AI",
+    "iconKey": "headphones",
+    "question": "Which of the following is an example of Generative AI?",
+    "options": {
+      "A": "A basic calculator performing addition",
+      "B": "A wall clock showing the time",
+      "C": "An AI system creating an original song from a text prompt",
+      "D": "A USB drive storing files"
+    },
+    "correctOption": "C",
+    "correctAnswerText": "An AI system creating an original song from a text prompt",
+    "reinforcingFact": "Generative AI creates brand-new content—such as original songs, images, text, or code—from prompts.",
+    "wrongFeedback": "Almost! Generative AI creates brand-new content—such as original songs, images, text, or code—from prompts."
+  },
+  {
+    "id": 23,
+    "part": "Artificial Intelligence & Practical Applications",
+    "category": "AI Literacy",
+    "iconKey": "alert-triangle",
+    "question": "What is an \"AI hallucination\"?",
+    "options": {
+      "A": "When AI generates false or made-up information and presents it as fact",
+      "B": "When a phone battery gets weak",
+      "C": "When internet speed increases",
+      "D": "When a screen brightness flickers"
+    },
+    "correctOption": "A",
+    "correctAnswerText": "When AI generates false or made-up information and presents it as fact",
+    "reinforcingFact": "An AI hallucination happens when an AI confidently invents false or inaccurate information.",
+    "wrongFeedback": "Good try! An AI hallucination happens when an AI confidently invents false or inaccurate information."
+  },
+  {
+    "id": 24,
+    "part": "Artificial Intelligence & Practical Applications",
+    "category": "AI Literacy",
+    "iconKey": "check-circle-2",
+    "question": "Which statement about AI-generated answers is true?",
+    "options": {
+      "A": "AI is 100% accurate all the time",
+      "B": "AI outputs can contain errors and should always be verified",
+      "C": "AI never makes math or citation mistakes",
+      "D": "AI gets all answers from live human operators"
+    },
+    "correctOption": "B",
+    "correctAnswerText": "AI outputs can contain errors and should always be verified",
+    "reinforcingFact": "AI models predict patterns and can make mistakes, so their outputs should always be fact-checked.",
+    "wrongFeedback": "Remember: AI models predict patterns and can make mistakes, so their outputs should always be fact-checked."
+  },
+  {
+    "id": 25,
+    "part": "Artificial Intelligence & Practical Applications",
+    "category": "Prompt Engineering",
+    "iconKey": "sliders-horizontal",
+    "question": "Which is the best way to improve the quality of responses from a generative AI tool?",
+    "options": {
+      "A": "Give vague, one-word instructions",
+      "B": "Use clear, specific, and well-structured prompts with context",
+      "C": "Provide zero context",
+      "D": "Repeat the exact same unclear prompt"
+    },
+    "correctOption": "B",
+    "correctAnswerText": "Use clear, specific, and well-structured prompts with context",
+    "reinforcingFact": "Prompt engineering works best when you give clear, specific instructions and helpful context rather than vague inputs.",
+    "wrongFeedback": "Prompt engineering works best when you give clear, specific instructions and helpful context rather than vague inputs."
+  },
+  {
+    "id": 26,
+    "part": "Artificial Intelligence & Practical Applications",
+    "category": "AI Tools",
+    "iconKey": "sparkles",
+    "question": "Which of these is Google's multimodal AI assistant?",
+    "options": {
+      "A": "Gemini",
+      "B": "WhatsApp",
+      "C": "Spotify",
+      "D": "Pinterest"
+    },
+    "correctOption": "A",
+    "correctAnswerText": "Gemini",
+    "reinforcingFact": "Gemini is Google's AI assistant capable of working across text, images, audio, and code.",
+    "wrongFeedback": "Not quite! Gemini is Google's AI assistant capable of working across text, images, audio, and code."
+  },
+  {
+    "id": 27,
+    "part": "Artificial Intelligence & Practical Applications",
+    "category": "AI Tools",
+    "iconKey": "layers",
+    "question": "Which AI assistant developed by Microsoft is integrated into Word, Excel, PowerPoint, and Windows?",
+    "options": {
+      "A": "Microsoft Copilot",
+      "B": "Canva",
+      "C": "Snapchat",
+      "D": "Telegram"
+    },
+    "correctOption": "A",
+    "correctAnswerText": "Microsoft Copilot",
+    "reinforcingFact": "Microsoft Copilot is Microsoft's AI assistant built directly into Windows and Microsoft 365 productivity apps.",
+    "wrongFeedback": "Close! Microsoft Copilot is Microsoft's AI assistant built directly into Windows and Microsoft 365 productivity apps."
+  },
+  {
+    "id": 28,
+    "part": "Artificial Intelligence & Practical Applications",
+    "category": "Real-World AI",
+    "iconKey": "heart-pulse",
+    "question": "How is AI commonly used in modern healthcare?",
+    "options": {
+      "A": "By analyzing medical scans and X-rays to help doctors detect diseases early",
+      "B": "By printing paper hospital cards",
+      "C": "By arranging waiting room chairs",
+      "D": "By manually turning off lights"
+    },
+    "correctOption": "A",
+    "correctAnswerText": "By analyzing medical scans and X-rays to help doctors detect diseases early",
+    "reinforcingFact": "In healthcare, AI helps doctors spot patterns in medical images and data to support faster diagnosis.",
+    "wrongFeedback": "Good try! In healthcare, AI helps doctors spot patterns in medical images and data to support faster diagnosis."
+  },
+  {
+    "id": 29,
+    "part": "Artificial Intelligence & Practical Applications",
+    "category": "Computer Vision",
+    "iconKey": "scan-face",
+    "question": "What is facial recognition technology primarily used for?",
+    "options": {
+      "A": "Identifying or verifying a person's identity using their facial features",
+      "B": "Measuring internet bandwidth",
+      "C": "Writing spreadsheet formulas",
+      "D": "Checking battery health"
+    },
+    "correctOption": "A",
+    "correctAnswerText": "Identifying or verifying a person's identity using their facial features",
+    "reinforcingFact": "Facial recognition maps unique facial features to verify identity, such as unlocking a smartphone.",
+    "wrongFeedback": "Not quite! Facial recognition maps unique facial features to verify identity, such as unlocking a smartphone."
+  },
+  {
+    "id": 30,
+    "part": "Artificial Intelligence & Practical Applications",
+    "category": "AI Ethics",
+    "iconKey": "shield-check",
+    "question": "Which of the following demonstrates responsible and ethical use of AI?",
+    "options": {
+      "A": "Using AI to spread fake news",
+      "B": "Submitting AI work blindly without checking it",
+      "C": "Verifying AI-generated information and respecting privacy and copyright",
+      "D": "Pasting private passwords into public AI chats"
+    },
+    "correctOption": "C",
+    "correctAnswerText": "Verifying AI-generated information and respecting privacy and copyright",
+    "reinforcingFact": "Responsible AI use means fact-checking outputs, protecting private data, and respecting copyright and honesty.",
+    "wrongFeedback": "Responsible AI use means fact-checking outputs, protecting private data, and respecting copyright and honesty."
+  }
+]

@@ -1,0 +1,512 @@
+[
+  {
+    "id": 1,
+    "part": "Apps & Icons",
+    "category": "App Identification",
+    "iconKey": "message-circle",
+    "question": "Which app has a green icon with a white speech bubble and a telephone inside it?",
+    "options": {
+      "A": "Instagram",
+      "B": "WhatsApp",
+      "C": "Spotify",
+      "D": "YouTube"
+    },
+    "correctOption": "B",
+    "correctAnswerText": "WhatsApp",
+    "reinforcingFact": "That green speech-bubble icon belongs to WhatsApp, which is used for sending messages and making calls.",
+    "wrongFeedback": "Good try! That green speech-bubble icon belongs to WhatsApp, which is used for sending messages and making calls."
+  },
+  {
+    "id": 2,
+    "part": "Apps & Icons",
+    "category": "App Identification",
+    "iconKey": "play",
+    "question": "Which app has a red rectangle icon with a white sideways triangle (play button) in the middle?",
+    "options": {
+      "A": "YouTube",
+      "B": "TikTok",
+      "C": "Google Maps",
+      "D": "Zoom"
+    },
+    "correctOption": "A",
+    "correctAnswerText": "YouTube",
+    "reinforcingFact": "The red icon with the white play button is YouTube, where people watch and share videos.",
+    "wrongFeedback": "Not quite! The red icon with the white play button is YouTube, where people watch and share videos."
+  },
+  {
+    "id": 3,
+    "part": "Apps & Icons",
+    "category": "App Identification",
+    "iconKey": "video",
+    "question": "Which app is mainly used for watching and creating short, fun dance and comedy videos?",
+    "options": {
+      "A": "Microsoft Excel",
+      "B": "TikTok",
+      "C": "Gmail",
+      "D": "Google Drive"
+    },
+    "correctOption": "B",
+    "correctAnswerText": "TikTok",
+    "reinforcingFact": "TikTok is the popular social media app used for creating and watching short videos.",
+    "wrongFeedback": "Almost! TikTok is the popular social media app used for creating and watching short videos."
+  },
+  {
+    "id": 4,
+    "part": "Apps & Icons",
+    "category": "Navigation Apps",
+    "iconKey": "map-pin",
+    "question": "Which app helps you find your way to a new place using maps and voice directions?",
+    "options": {
+      "A": "Google Maps",
+      "B": "Spotify",
+      "C": "Canva",
+      "D": "Pinterest"
+    },
+    "correctOption": "A",
+    "correctAnswerText": "Google Maps",
+    "reinforcingFact": "Google Maps is the navigation app that shows roads, traffic, and step-by-step directions.",
+    "wrongFeedback": "Good guess, but Google Maps is the navigation app that shows roads, traffic, and step-by-step directions."
+  },
+  {
+    "id": 5,
+    "part": "Apps & Icons",
+    "category": "Design & Creativity",
+    "iconKey": "palette",
+    "question": "Which colorful design app lets students easily make posters, birthday cards, and school slides?",
+    "options": {
+      "A": "WhatsApp",
+      "B": "Canva",
+      "C": "Netflix",
+      "D": "Telegram"
+    },
+    "correctOption": "B",
+    "correctAnswerText": "Canva",
+    "reinforcingFact": "Canva is a beginner-friendly graphic design app used for making posters, cards, and presentations.",
+    "wrongFeedback": "Not that one! Canva is a beginner-friendly graphic design app used for making posters, cards, and presentations."
+  },
+  {
+    "id": 6,
+    "part": "Apps & Icons",
+    "category": "App Identification",
+    "iconKey": "music",
+    "question": "Which app has a green circle icon with three black curved soundwaves inside?",
+    "options": {
+      "A": "Spotify",
+      "B": "Snapchat",
+      "C": "Microsoft Word",
+      "D": "Zoom"
+    },
+    "correctOption": "A",
+    "correctAnswerText": "Spotify",
+    "reinforcingFact": "That green icon with soundwaves is Spotify, an app used for listening to music and podcasts.",
+    "wrongFeedback": "Nice try! That green icon with soundwaves is Spotify, an app used for listening to music and podcasts."
+  },
+  {
+    "id": 7,
+    "part": "Apps & Icons",
+    "category": "App Identification",
+    "iconKey": "ghost",
+    "question": "Which app has a bright yellow icon with a little white ghost on it?",
+    "options": {
+      "A": "Instagram",
+      "B": "Snapchat",
+      "C": "Duolingo",
+      "D": "YouTube"
+    },
+    "correctOption": "B",
+    "correctAnswerText": "Snapchat",
+    "reinforcingFact": "The yellow icon with a white ghost is Snapchat, used for sending quick photos and fun filter snaps.",
+    "wrongFeedback": "Close! The yellow icon with a white ghost is Snapchat, used for sending quick photos and fun filter snaps."
+  },
+  {
+    "id": 8,
+    "part": "Apps & Icons",
+    "category": "Learning Apps",
+    "iconKey": "languages",
+    "question": "Which educational app features a green owl mascot and helps you learn new languages like French or Spanish?",
+    "options": {
+      "A": "Kahoot!",
+      "B": "Duolingo",
+      "C": "Netflix",
+      "D": "CapCut"
+    },
+    "correctOption": "B",
+    "correctAnswerText": "Duolingo",
+    "reinforcingFact": "Duolingo is the language-learning app with the famous green owl mascot.",
+    "wrongFeedback": "Not quite! Duolingo is the language-learning app with the famous green owl mascot."
+  },
+  {
+    "id": 9,
+    "part": "Apps & Icons",
+    "category": "Learning Apps",
+    "iconKey": "gamepad-2",
+    "question": "Which app is widely used by teachers and students to play fun live quiz games in class?",
+    "options": {
+      "A": "Kahoot!",
+      "B": "Spotify",
+      "C": "Google Maps",
+      "D": "WhatsApp"
+    },
+    "correctOption": "A",
+    "correctAnswerText": "Kahoot!",
+    "reinforcingFact": "Kahoot! is the game-based learning app where students answer timed quiz questions on their screens.",
+    "wrongFeedback": "Good try! Kahoot! is the game-based learning app where students answer timed quiz questions on their screens."
+  },
+  {
+    "id": 10,
+    "part": "Apps & Icons",
+    "category": "Communication Apps",
+    "iconKey": "webcam",
+    "question": "Which app is used for live video classes and online meetings with teachers and classmates?",
+    "options": {
+      "A": "Pinterest",
+      "B": "Zoom",
+      "C": "Instagram",
+      "D": "TikTok"
+    },
+    "correctOption": "B",
+    "correctAnswerText": "Zoom",
+    "reinforcingFact": "Zoom is a video-conferencing app that lets people see and talk to each other online.",
+    "wrongFeedback": "Almost! Zoom is a video-conferencing app that lets people see and talk to each other online."
+  },
+  {
+    "id": 11,
+    "part": "Apps & Icons",
+    "category": "School & Productivity",
+    "iconKey": "file-text",
+    "question": "Which Microsoft app is best for typing school essays, stories, and letters?",
+    "options": {
+      "A": "Microsoft Excel",
+      "B": "Microsoft Word",
+      "C": "PowerPoint",
+      "D": "Paint"
+    },
+    "correctOption": "B",
+    "correctAnswerText": "Microsoft Word",
+    "reinforcingFact": "Microsoft Word is the document app made for typing and formatting text like essays and letters.",
+    "wrongFeedback": "Not quite! Microsoft Word is the document app made for typing and formatting text like essays and letters."
+  },
+  {
+    "id": 12,
+    "part": "Apps & Icons",
+    "category": "Entertainment Apps",
+    "iconKey": "clapperboard",
+    "question": "Which app is used for watching movies, cartoons, and TV shows online?",
+    "options": {
+      "A": "Netflix",
+      "B": "Gmail",
+      "C": "Google Docs",
+      "D": "LinkedIn"
+    },
+    "correctOption": "A",
+    "correctAnswerText": "Netflix",
+    "reinforcingFact": "Netflix is the streaming app where families watch movies and animated series.",
+    "wrongFeedback": "Good guess, but Netflix is the streaming app where families watch movies and animated series."
+  },
+  {
+    "id": 13,
+    "part": "Apps & Icons",
+    "category": "Communication Apps",
+    "iconKey": "mail",
+    "question": "Which app is used for sending and receiving electronic mail (emails)?",
+    "options": {
+      "A": "TikTok",
+      "B": "Gmail",
+      "C": "Spotify",
+      "D": "CapCut"
+    },
+    "correctOption": "B",
+    "correctAnswerText": "Gmail",
+    "reinforcingFact": "Gmail is Google's email app used to send and receive messages over the internet.",
+    "wrongFeedback": "Not that one! Gmail is Google's email app used to send and receive messages over the internet."
+  },
+  {
+    "id": 14,
+    "part": "Apps & Icons",
+    "category": "Design & Creativity",
+    "iconKey": "scissors",
+    "question": "Which app lets you trim, join, and add music or captions to videos on your phone?",
+    "options": {
+      "A": "CapCut",
+      "B": "Google Maps",
+      "C": "Microsoft Word",
+      "D": "Duolingo"
+    },
+    "correctOption": "A",
+    "correctAnswerText": "CapCut",
+    "reinforcingFact": "CapCut is a popular video-editing app used to cut clips and add effects to videos.",
+    "wrongFeedback": "Close! CapCut is a popular video-editing app used to cut clips and add effects to videos."
+  },
+  {
+    "id": 15,
+    "part": "Apps & Icons",
+    "category": "Creative Gaming",
+    "iconKey": "blocks",
+    "question": "Which of these is a popular sandbox game app where players build worlds with blocks?",
+    "options": {
+      "A": "Minecraft",
+      "B": "WhatsApp",
+      "C": "Zoom",
+      "D": "Google Drive"
+    },
+    "correctOption": "A",
+    "correctAnswerText": "Minecraft",
+    "reinforcingFact": "Minecraft is the creative block-building game app where players explore and construct worlds.",
+    "wrongFeedback": "Good try! Minecraft is the creative block-building game app where players explore and construct worlds."
+  },
+  {
+    "id": 16,
+    "part": "Apps & Icons",
+    "category": "Online Safety",
+    "iconKey": "shield-check",
+    "question": "Where should you safely download apps onto an Android phone or tablet?",
+    "options": {
+      "A": "From a random text link",
+      "B": "Google Play Store",
+      "C": "Microsoft Word",
+      "D": "YouTube comments"
+    },
+    "correctOption": "B",
+    "correctAnswerText": "Google Play Store",
+    "reinforcingFact": "You should always download Android apps from the official Google Play Store to avoid harmful files.",
+    "wrongFeedback": "Safety first! You should always download Android apps from the official Google Play Store to avoid harmful files."
+  },
+  {
+    "id": 17,
+    "part": "Apps & Icons",
+    "category": "Cloud Storage",
+    "iconKey": "cloud",
+    "question": "Which app lets you save your homework files and photos online so you don't lose them?",
+    "options": {
+      "A": "Google Drive",
+      "B": "TikTok",
+      "C": "Spotify",
+      "D": "Netflix"
+    },
+    "correctOption": "A",
+    "correctAnswerText": "Google Drive",
+    "reinforcingFact": "Google Drive is a cloud storage app that keeps your files safely backed up online.",
+    "wrongFeedback": "Not quite! Google Drive is a cloud storage app that keeps your files safely backed up online."
+  },
+  {
+    "id": 18,
+    "part": "Apps & Icons",
+    "category": "App Identification",
+    "iconKey": "camera",
+    "question": "Which app is used for sharing photos and short Reels, and has a colorful camera-shaped icon?",
+    "options": {
+      "A": "LinkedIn",
+      "B": "Instagram",
+      "C": "Microsoft Excel",
+      "D": "Gmail"
+    },
+    "correctOption": "B",
+    "correctAnswerText": "Instagram",
+    "reinforcingFact": "Instagram is the photo- and video-sharing app with the colorful camera icon.",
+    "wrongFeedback": "Almost! Instagram is the photo- and video-sharing app with the colorful camera icon."
+  },
+  {
+    "id": 19,
+    "part": "Artificial Intelligence for Kids",
+    "category": "Artificial Intelligence",
+    "iconKey": "cpu",
+    "question": "What do the letters \"AI\" stand for?",
+    "options": {
+      "A": "Amazing Internet",
+      "B": "Artificial Intelligence",
+      "C": "Automatic Icon",
+      "D": "Apple Information"
+    },
+    "correctOption": "B",
+    "correctAnswerText": "Artificial Intelligence",
+    "reinforcingFact": "AI stands for Artificial Intelligence, which helps computers perform smart tasks.",
+    "wrongFeedback": "Good try! AI stands for Artificial Intelligence, which helps computers perform smart tasks."
+  },
+  {
+    "id": 20,
+    "part": "Artificial Intelligence for Kids",
+    "category": "AI Basics",
+    "iconKey": "terminal",
+    "question": "What do we call the instructions or questions you type into an AI tool?",
+    "options": {
+      "A": "A password",
+      "B": "A prompt",
+      "C": "A battery",
+      "D": "A sticker"
+    },
+    "correctOption": "B",
+    "correctAnswerText": "A prompt",
+    "reinforcingFact": "The text instruction you give an AI tool to tell it what to create is called a prompt.",
+    "wrongFeedback": "Not quite! The text instruction you give an AI tool to tell it what to create is called a prompt."
+  },
+  {
+    "id": 21,
+    "part": "Artificial Intelligence for Kids",
+    "category": "AI Tools",
+    "iconKey": "bot",
+    "question": "Which of these is a famous AI chatbot you can ask questions to help explain a school topic?",
+    "options": {
+      "A": "ChatGPT",
+      "B": "Google Maps",
+      "C": "Spotify",
+      "D": "Netflix"
+    },
+    "correctOption": "A",
+    "correctAnswerText": "ChatGPT",
+    "reinforcingFact": "ChatGPT is an AI assistant that can answer questions, summarize stories, and help with ideas.",
+    "wrongFeedback": "Almost! ChatGPT is an AI assistant that can answer questions, summarize stories, and help with ideas."
+  },
+  {
+    "id": 22,
+    "part": "Artificial Intelligence for Kids",
+    "category": "AI Tools",
+    "iconKey": "sparkles",
+    "question": "Which AI assistant is made by Google and has a colorful four-pointed star icon?",
+    "options": {
+      "A": "Gemini",
+      "B": "WhatsApp",
+      "C": "TikTok",
+      "D": "CapCut"
+    },
+    "correctOption": "A",
+    "correctAnswerText": "Gemini",
+    "reinforcingFact": "Gemini is Google's AI assistant with the four-pointed star icon.",
+    "wrongFeedback": "Good guess, but Gemini is Google's AI assistant with the four-pointed star icon."
+  },
+  {
+    "id": 23,
+    "part": "Artificial Intelligence for Kids",
+    "category": "AI Pictures",
+    "iconKey": "wand-2",
+    "question": "Can AI tools create brand-new pictures from a sentence you type?",
+    "options": {
+      "A": "Yes, using AI image generators",
+      "B": "No, never",
+      "C": "Only on a calculator",
+      "D": "Only without electricity"
+    },
+    "correctOption": "A",
+    "correctAnswerText": "Yes, using AI image generators",
+    "reinforcingFact": "AI image generators can turn a descriptive sentence into a brand-new picture.",
+    "wrongFeedback": "Actually, yes! AI image generators can turn a descriptive sentence into a brand-new picture."
+  },
+  {
+    "id": 24,
+    "part": "Artificial Intelligence for Kids",
+    "category": "AI Music",
+    "iconKey": "headphones",
+    "question": "Can AI tools help compose an original song with music and singing from a text prompt?",
+    "options": {
+      "A": "No, computers cannot make music",
+      "B": "Yes, using AI music generators",
+      "C": "Only with a camera",
+      "D": "Only inside Google Maps"
+    },
+    "correctOption": "B",
+    "correctAnswerText": "Yes, using AI music generators",
+    "reinforcingFact": "Modern AI music tools can generate original melodies, beats, and lyrics from your prompt.",
+    "wrongFeedback": "Surprise—yes! Modern AI music tools can generate original melodies, beats, and lyrics from your prompt."
+  },
+  {
+    "id": 25,
+    "part": "Artificial Intelligence for Kids",
+    "category": "Smart AI Habits",
+    "iconKey": "book-open-check",
+    "question": "If an AI tool gives you an answer for your school project, what should you do?",
+    "options": {
+      "A": "Copy it blindly without reading",
+      "B": "Double-check it with a book, teacher, or parent",
+      "C": "Delete your computer",
+      "D": "Never read it"
+    },
+    "correctOption": "B",
+    "correctAnswerText": "Double-check it with a book, teacher, or parent",
+    "reinforcingFact": "AI can sometimes make mistakes, so you should always double-check its answers with a trusted source.",
+    "wrongFeedback": "Remember: AI can sometimes make mistakes, so you should always double-check its answers!"
+  },
+  {
+    "id": 26,
+    "part": "Artificial Intelligence for Kids",
+    "category": "Everyday AI",
+    "iconKey": "scan-face",
+    "question": "How can a smartphone camera use AI in everyday life?",
+    "options": {
+      "A": "To charge the battery faster",
+      "B": "To unlock the phone by recognizing your face",
+      "C": "To make the phone heavier",
+      "D": "To turn off the Wi-Fi"
+    },
+    "correctOption": "B",
+    "correctAnswerText": "To unlock the phone by recognizing your face",
+    "reinforcingFact": "Face unlock uses AI to recognize facial features and unlock the phone for its owner.",
+    "wrongFeedback": "Good try! Face unlock uses AI to recognize facial features and unlock the phone for its owner."
+  },
+  {
+    "id": 27,
+    "part": "Artificial Intelligence for Kids",
+    "category": "Prompt Craft",
+    "iconKey": "image",
+    "question": "Which type of prompt gives you a much better AI picture?",
+    "options": {
+      "A": "Typing just one word like \"dog\"",
+      "B": "Giving clear details like \"a happy golden puppy wearing a red space helmet on the moon\"",
+      "C": "Typing random letters",
+      "D": "Leaving the box blank"
+    },
+    "correctOption": "B",
+    "correctAnswerText": "Giving clear details like \"a happy golden puppy wearing a red space helmet on the moon\"",
+    "reinforcingFact": "The secret to great AI art is adding clear, specific details so the AI knows exactly what to draw.",
+    "wrongFeedback": "The secret to great AI art is adding clear, specific details so the AI knows exactly what to draw."
+  },
+  {
+    "id": 28,
+    "part": "Artificial Intelligence for Kids",
+    "category": "Everyday AI",
+    "iconKey": "mic",
+    "question": "Which of these is a smart voice assistant that answers spoken questions?",
+    "options": {
+      "A": "Siri",
+      "B": "Microsoft Paint",
+      "C": "Calculator",
+      "D": "Notepad"
+    },
+    "correctOption": "A",
+    "correctAnswerText": "Siri",
+    "reinforcingFact": "Siri is Apple's voice-powered AI assistant that listens and responds to spoken requests.",
+    "wrongFeedback": "Not quite! Siri is Apple's voice-powered AI assistant that listens and responds to spoken requests."
+  },
+  {
+    "id": 29,
+    "part": "Artificial Intelligence for Kids",
+    "category": "AI Safety",
+    "iconKey": "lock",
+    "question": "Why should you NEVER share your home address, school name, or passwords with an AI chatbot?",
+    "options": {
+      "A": "It breaks the keyboard",
+      "B": "To protect your personal privacy and safety online",
+      "C": "It makes the screen turn blue",
+      "D": "AI only likes numbers"
+    },
+    "correctOption": "B",
+    "correctAnswerText": "To protect your personal privacy and safety online",
+    "reinforcingFact": "Never sharing private details like addresses or passwords keeps your personal information safe online.",
+    "wrongFeedback": "Good online safety rule: never share private details like addresses or passwords so you keep your personal information safe."
+  },
+  {
+    "id": 30,
+    "part": "Artificial Intelligence for Kids",
+    "category": "Everyday AI",
+    "iconKey": "tv",
+    "question": "How does YouTube or Netflix know how to suggest videos you might enjoy?",
+    "options": {
+      "A": "Someone guesses randomly",
+      "B": "It uses AI recommendations based on what you watched before",
+      "C": "It checks the weather",
+      "D": "It uses a calculator"
+    },
+    "correctOption": "B",
+    "correctAnswerText": "It uses AI recommendations based on what you watched before",
+    "reinforcingFact": "Behind the scenes, AI recommendation systems look at videos you liked earlier to suggest similar ones.",
+    "wrongFeedback": "Behind the scenes, AI recommendation systems look at videos you liked earlier to suggest similar ones."
+  }
+]

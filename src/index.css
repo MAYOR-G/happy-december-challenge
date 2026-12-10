@@ -1,0 +1,97 @@
+@import "@fontsource/outfit/600.css";
+@import "@fontsource/outfit/700.css";
+@import "@fontsource/plus-jakarta-sans/400.css";
+@import "@fontsource/plus-jakarta-sans/500.css";
+@import "@fontsource/plus-jakarta-sans/600.css";
+@import "@fontsource/plus-jakarta-sans/700.css";
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --color-navy-deep: #0B132B;
+  --color-navy-surface: #121D3D;
+  --color-navy-elevated: #182752;
+  --color-emerald-glow: #10B981;
+  --color-gold-warm: #F59E0B;
+  --color-cyan-electric: #06B6D4;
+  --color-coral-bright: #F43F5E;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #0B132B;
+    color: #F8FAFC;
+    color-scheme: dark;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible {
+    outline: 3px solid #06B6D4;
+    outline-offset: 2px;
+  }
+}
+
+/* 3D Card Flip Animation Stage — single smooth exponential ease-out, zero overshoot */
+.perspective-stage {
+  perspective: 1600px;
+}
+
+@keyframes cardFlipEnter {
+  0% {
+    opacity: 0;
+    transform: rotateY(-78deg) scale(0.84) translateY(16px);
+  }
+  100% {
+    opacity: 1;
+    transform: rotateY(0deg) scale(1) translateY(0);
+  }
+}
+
+@keyframes backdropFadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes gentlePopIn {
+  0% {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-card-flip-enter {
+  transform-style: preserve-3d;
+  animation: cardFlipEnter 420ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-backdrop-fade {
+  animation: backdropFadeIn 180ms ease-out both;
+}
+
+.animate-pop-in {
+  animation: gentlePopIn 220ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-card-flip-enter,
+  .animate-backdrop-fade,
+  .animate-pop-in {
+    animation: none !important;
+    transform: none !important;
+  }
+}
