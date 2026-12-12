@@ -8,6 +8,7 @@ import {
   Trophy,
   X,
   XCircle,
+  Zap,
 } from 'lucide-react';
 import { soundEngine } from '../audio/soundEngine';
 import { TopicIcon } from './TopicIcon';
@@ -23,6 +24,7 @@ const OPTION_KEYS: OptionKey[] = ['A', 'B', 'C', 'D'];
 interface QuestionModalProps {
   question: QuizQuestion;
   ageGroup: AgeGroupId;
+  isTieBreaker?: boolean;
   existingResult?: QuestionResult;
   onSubmitAnswer: (selectedOption: OptionKey, isCorrect: boolean) => void;
   onClose: () => void;
@@ -66,6 +68,7 @@ function triggerSuccessConfetti() {
 export function QuestionModal({
   question,
   ageGroup,
+  isTieBreaker = false,
   existingResult,
   onSubmitAnswer,
   onClose,
@@ -170,8 +173,14 @@ export function QuestionModal({
           <div className="relative z-10 flex flex-wrap items-center justify-between gap-3 border-b border-white/10 pb-3.5">
             <div className="flex flex-wrap items-center gap-2.5">
               <span className="font-display rounded-xl bg-amber-400 px-3.5 py-1 text-base font-bold tabular-nums text-slate-950">
-                Card #{question.id}
+                {question.code ?? `Card #${question.id}`}
               </span>
+              {isTieBreaker ? (
+                <span className="inline-flex items-center gap-1.5 rounded-xl border border-amber-400/45 bg-amber-400/15 px-3 py-1 text-sm font-bold text-amber-200">
+                  <Zap className="h-4 w-4 text-amber-300" />
+                  <span>Sudden Death / Tie-Breaker</span>
+                </span>
+              ) : null}
               <span className="inline-flex items-center gap-2 rounded-xl border border-cyan-400/35 bg-[#0B132B] px-3 py-1 text-sm font-semibold text-cyan-200">
                 <TopicIcon iconKey={question.iconKey} className="h-4 w-4 text-cyan-300" />
                 <span>{question.category}</span>

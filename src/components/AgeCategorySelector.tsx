@@ -1,9 +1,13 @@
-import { ArrowRight, Cpu, Rocket, Trophy } from 'lucide-react';
+import { ArrowRight, Cpu, Rocket, Trophy, Zap } from 'lucide-react';
 import type { AgeGroupId, QuizProgressMap } from '../types/challenge';
 
 interface AgeCategorySelectorProps {
   juniorProgress: QuizProgressMap;
+  juniorTotal: number;
   teenProgress: QuizProgressMap;
+  teenTotal: number;
+  tieBreakerProgress: QuizProgressMap;
+  tieBreakerTotal: number;
   onSelectAgeGroup: (ageGroup: AgeGroupId) => void;
 }
 
@@ -16,11 +20,16 @@ function summarizeProgress(progress: QuizProgressMap) {
 
 export function AgeCategorySelector({
   juniorProgress,
+  juniorTotal,
   teenProgress,
+  teenTotal,
+  tieBreakerProgress,
+  tieBreakerTotal,
   onSelectAgeGroup,
 }: AgeCategorySelectorProps) {
   const juniorStats = summarizeProgress(juniorProgress);
   const teenStats = summarizeProgress(teenProgress);
+  const tieBreakerStats = summarizeProgress(tieBreakerProgress);
 
   return (
     <section className="mx-auto flex w-full max-w-6xl flex-1 flex-col justify-center px-4 py-6 sm:px-6 lg:px-8 lg:py-8">
@@ -29,7 +38,7 @@ export function AgeCategorySelector({
           Choose Your Age Category
         </h2>
         <p className="mx-auto mt-2.5 max-w-2xl text-base text-slate-300 sm:text-lg">
-          Select an innovator group below to open their 30-card live stage quiz board
+          Select an innovator group below to open their live stage quiz board
         </p>
       </div>
 
@@ -55,7 +64,7 @@ export function AgeCategorySelector({
             </h3>
             <p className="mt-2 text-base leading-relaxed text-slate-300">
               App icons, everyday digital tools, safe downloading habits, and friendly AI
-              foundations for young explorers.
+              foundations across {juniorTotal} stage cards.
             </p>
           </div>
 
@@ -63,7 +72,7 @@ export function AgeCategorySelector({
             <div className="flex items-center justify-between gap-3">
               <div>
                 <div className="font-display text-2xl font-bold tabular-nums text-white">
-                  {juniorStats.completed} / 30 Completed
+                  {juniorStats.completed} / {juniorTotal} Completed
                 </div>
                 <div className="mt-1 flex items-center gap-1.5 text-sm font-medium text-emerald-300">
                   <Trophy className="h-4 w-4" />
@@ -78,7 +87,7 @@ export function AgeCategorySelector({
             <div className="mt-4 h-2.5 w-full overflow-hidden rounded-full bg-[#080F22]">
               <div
                 className="h-full rounded-full bg-amber-400 transition-[width] duration-300"
-                style={{ width: `${(juniorStats.completed / 30) * 100}%` }}
+                style={{ width: `${(juniorStats.completed / juniorTotal) * 100}%` }}
               />
             </div>
           </div>
@@ -104,8 +113,8 @@ export function AgeCategorySelector({
               Teen Innovators
             </h3>
             <p className="mt-2 text-base leading-relaxed text-slate-300">
-              Platform ownership, productivity ecosystems, prompt engineering, AI hallucinations, and
-              real-world tech ethics.
+              Platform ownership, productivity ecosystems, prompt engineering, AI ethics, plus a{' '}
+              {tieBreakerTotal}-card tie-breaker backup deck.
             </p>
           </div>
 
@@ -113,11 +122,21 @@ export function AgeCategorySelector({
             <div className="flex items-center justify-between gap-3">
               <div>
                 <div className="font-display text-2xl font-bold tabular-nums text-white">
-                  {teenStats.completed} / 30 Completed
+                  {teenStats.completed} / {teenTotal} Completed
                 </div>
-                <div className="mt-1 flex items-center gap-1.5 text-sm font-medium text-emerald-300">
-                  <Trophy className="h-4 w-4" />
-                  <span>{teenStats.correct} Correct Answers</span>
+                <div className="mt-1 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm font-medium">
+                  <span className="flex items-center gap-1.5 text-emerald-300">
+                    <Trophy className="h-4 w-4" />
+                    <span>{teenStats.correct} Correct Answers</span>
+                  </span>
+                  {tieBreakerStats.completed > 0 ? (
+                    <span className="flex items-center gap-1 text-amber-300">
+                      <Zap className="h-3.5 w-3.5" />
+                      <span>
+                        {tieBreakerStats.completed} / {tieBreakerTotal} Tie-Breaker
+                      </span>
+                    </span>
+                  ) : null}
                 </div>
               </div>
               <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-cyan-400 text-slate-950 transition-transform duration-200 group-hover:translate-x-1">
@@ -128,7 +147,7 @@ export function AgeCategorySelector({
             <div className="mt-4 h-2.5 w-full overflow-hidden rounded-full bg-[#080F22]">
               <div
                 className="h-full rounded-full bg-cyan-400 transition-[width] duration-300"
-                style={{ width: `${(teenStats.completed / 30) * 100}%` }}
+                style={{ width: `${(teenStats.completed / teenTotal) * 100}%` }}
               />
             </div>
           </div>

@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "code": "TB-1",
+    "part": "Tie-Breaker / Backup Deck",
+    "category": "App Ownership",
+    "iconKey": "building-2",
+    "question": "Which technology company owns YouTube?",
+    "options": {
+      "A": "Meta",
+      "B": "Microsoft",
+      "C": "Google (Alphabet)",
+      "D": "Apple"
+    },
+    "correctOption": "C",
+    "correctAnswerText": "Google (Alphabet)",
+    "reinforcingFact": "Google (under parent company Alphabet) acquired YouTube in 2006 and owns it today.",
+    "wrongFeedback": "Tricky one! Google (under parent company Alphabet) acquired YouTube in 2006 and owns it today."
+  },
+  {
+    "id": 2,
+    "code": "TB-2",
+    "part": "Tie-Breaker / Backup Deck",
+    "category": "Tech History",
+    "iconKey": "video",
+    "question": "Which global short-video app merged with Musical.ly in 2018?",
+    "options": {
+      "A": "Snapchat",
+      "B": "TikTok",
+      "C": "Instagram",
+      "D": "Pinterest"
+    },
+    "correctOption": "B",
+    "correctAnswerText": "TikTok",
+    "reinforcingFact": "ByteDance merged Musical.ly into TikTok in 2018, turning it into a global short-video platform.",
+    "wrongFeedback": "Close! ByteDance merged Musical.ly into TikTok in 2018, turning it into a global short-video platform."
+  },
+  {
+    "id": 3,
+    "code": "TB-3",
+    "part": "Tie-Breaker / Backup Deck",
+    "category": "Cybersecurity",
+    "iconKey": "lock",
+    "question": "In a website address starting with https://, what does the letter \"S\" stand for?",
+    "options": {
+      "A": "Speed",
+      "B": "Software",
+      "C": "Secure",
+      "D": "System"
+    },
+    "correctOption": "C",
+    "correctAnswerText": "Secure",
+    "reinforcingFact": "The \"S\" in HTTPS stands for Secure, meaning data between your browser and the site is encrypted.",
+    "wrongFeedback": "Good tech knowledge to keep: the \"S\" in HTTPS stands for Secure, meaning data between your browser and the site is encrypted."
+  },
+  {
+    "id": 4,
+    "code": "TB-4",
+    "part": "Tie-Breaker / Backup Deck",
+    "category": "Cloud Productivity",
+    "iconKey": "table",
+    "question": "Which Google Workspace application is the direct cloud equivalent of Microsoft Excel?",
+    "options": {
+      "A": "Google Docs",
+      "B": "Google Sheets",
+      "C": "Google Slides",
+      "D": "Google Forms"
+    },
+    "correctOption": "B",
+    "correctAnswerText": "Google Sheets",
+    "reinforcingFact": "Google Sheets is Google's spreadsheet tool for formulas, tables, and data analysis.",
+    "wrongFeedback": "Not quite! Google Sheets is Google's spreadsheet tool for formulas, tables, and data analysis."
+  },
+  {
+    "id": 5,
+    "code": "TB-5",
+    "part": "Tie-Breaker / Backup Deck",
+    "category": "Artificial Intelligence",
+    "iconKey": "brain",
+    "question": "In modern AI tools like ChatGPT, Gemini, and Claude, what does the acronym \"LLM\" stand for?",
+    "options": {
+      "A": "Logical Learning Machine",
+      "B": "Large Language Model",
+      "C": "Linear Logic Module",
+      "D": "Live Learning Memory"
+    },
+    "correctOption": "B",
+    "correctAnswerText": "Large Language Model",
+    "reinforcingFact": "LLM stands for Large Language Model, the type of AI trained on massive amounts of text to understand and generate language.",
+    "wrongFeedback": "Almost! LLM stands for Large Language Model, the type of AI trained on massive amounts of text to understand and generate language."
+  },
+  {
+    "id": 6,
+    "code": "TB-6",
+    "part": "Tie-Breaker / Backup Deck",
+    "category": "AI Media Literacy",
+    "iconKey": "scan-face",
+    "question": "What is the common term for synthetic media where AI is used to convincingly swap a person's face or clone their voice?",
+    "options": {
+      "A": "Pixelation",
+      "B": "Deepfake",
+      "C": "Screen mirroring",
+      "D": "Cloud syncing"
+    },
+    "correctOption": "B",
+    "correctAnswerText": "Deepfake",
+    "reinforcingFact": "AI-manipulated video or audio that imitates a real person's face or voice is called a deepfake.",
+    "wrongFeedback": "Not that one! AI-manipulated video or audio that imitates a real person's face or voice is called a deepfake."
+  },
+  {
+    "id": 7,
+    "code": "TB-7",
+    "part": "Tie-Breaker / Backup Deck",
+    "category": "AI Ethics",
+    "iconKey": "alert-triangle",
+    "question": "What happens if an AI system is trained mostly on biased or one-sided data?",
+    "options": {
+      "A": "It automatically corrects all bias by itself",
+      "B": "It can learn, repeat, and amplify those same biases",
+      "C": "Its internet speed drops",
+      "D": "It erases its own training files"
+    },
+    "correctOption": "B",
+    "correctAnswerText": "It can learn, repeat, and amplify those same biases",
+    "reinforcingFact": "AI learns from its training data, so biased inputs lead to biased outputs unless carefully tested and corrected.",
+    "wrongFeedback": "Remember: AI learns from its training data, so biased inputs lead to biased outputs unless carefully tested and corrected."
+  },
+  {
+    "id": 8,
+    "code": "TB-8",
+    "part": "Tie-Breaker / Backup Deck",
+    "category": "Cybersecurity",
+    "iconKey": "shield-check",
+    "question": "What does \"end-to-end encryption\" in messaging apps like WhatsApp mean?",
+    "options": {
+      "A": "Messages self-destruct after 1 second",
+      "B": "Only the sender and the intended recipient can read the messages",
+      "C": "Messages work without any internet",
+      "D": "Messages are posted publicly online"
+    },
+    "correctOption": "B",
+    "correctAnswerText": "Only the sender and the intended recipient can read the messages",
+    "reinforcingFact": "End-to-end encryption scrambles messages so only you and the person you're chatting with can read them.",
+    "wrongFeedback": "Good try! End-to-end encryption scrambles messages so only you and the person you're chatting with can read them."
+  },
+  {
+    "id": 9,
+    "code": "TB-9",
+    "part": "Tie-Breaker / Backup Deck",
+    "category": "AI Foundations",
+    "iconKey": "cpu",
+    "question": "What is the fundamental difference between a standard calculator app and a Generative AI app?",
+    "options": {
+      "A": "A calculator requires Wi-Fi, while AI never does",
+      "B": "A calculator follows fixed math rules, while Generative AI creates new outputs by learning patterns from data",
+      "C": "A calculator only runs on phones",
+      "D": "They work the exact same way"
+    },
+    "correctOption": "B",
+    "correctAnswerText": "A calculator follows fixed math rules, while Generative AI creates new outputs by learning patterns from data",
+    "reinforcingFact": "Traditional calculators follow hard-coded mathematical rules, whereas Generative AI predicts and creates new content from learned patterns.",
+    "wrongFeedback": "Not quite! Traditional calculators follow hard-coded mathematical rules, whereas Generative AI predicts and creates new content from learned patterns."
+  },
+  {
+    "id": 10,
+    "code": "TB-10",
+    "part": "Tie-Breaker / Backup Deck",
+    "category": "Tech Literacy",
+    "iconKey": "qr-code",
+    "question": "What does \"QR\" stand for in \"QR Code\" (the square codes scanned with a phone camera)?",
+    "options": {
+      "A": "Quality Rating",
+      "B": "Quick Response",
+      "C": "Quantum Reader",
+      "D": "Query Request"
+    },
+    "correctOption": "B",
+    "correctAnswerText": "Quick Response",
+    "reinforcingFact": "QR stands for Quick Response, because the code is designed to be decoded rapidly by cameras.",
+    "wrongFeedback": "Classic tech trivia! QR stands for Quick Response, because the code is designed to be decoded rapidly by cameras."
+  }
+]

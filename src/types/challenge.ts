@@ -1,9 +1,11 @@
 export type AppMode = 'quiz' | 'practical';
 export type AgeGroupId = '9-12' | '13-19';
+export type TeenBoardDeck = 'main' | 'tiebreaker';
 export type OptionKey = 'A' | 'B' | 'C' | 'D';
 
 export interface QuizQuestion {
   id: number;
+  code?: string;
   part: string;
   category: string;
   iconKey: string;
@@ -47,11 +49,13 @@ export interface PracticalChallengesData {
 }
 
 export interface PersistedChallengeState {
-  version: 2;
+  version: 3;
   mode: AppMode;
   selectedAgeGroup: AgeGroupId | null;
+  teenBoardDeck: TeenBoardDeck;
   soundMuted: boolean;
   quizProgress: Record<AgeGroupId, QuizProgressMap>;
+  tieBreakerProgress: QuizProgressMap;
   practical: {
     ageGroup: AgeGroupId;
     timerDurationSeconds: number;

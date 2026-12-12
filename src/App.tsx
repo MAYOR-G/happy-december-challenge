@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react';
 import questionsJuniorJson from './data/questions-9-12.json';
 import questionsTeenJson from './data/questions-13-19.json';
+import tieBreakerTeenJson from './data/tiebreaker-13-19.json';
 import { soundEngine } from './audio/soundEngine';
 import { AgeCategorySelector } from './components/AgeCategorySelector';
 import { HeaderBar } from './components/HeaderBar';
@@ -9,18 +10,21 @@ import { QuestionModal } from './components/QuestionModal';
 import { QuizBoard } from './components/QuizBoard';
 import { ResetConfirmModal } from './components/ResetConfirmModal';
 import { useChallengeStore } from './store/useChallengeStore';
-import type { OptionKey, QuizQuestion } from './types/challenge';
+import type { OptionKey, QuizQuestion, TeenBoardDeck } from './types/challenge';
 
 const juniorQuestions = questionsJuniorJson as QuizQuestion[];
 const teenQuestions = questionsTeenJson as QuizQuestion[];
+const teenTieBreakerQuestions = tieBreakerTeenJson as QuizQuestion[];
 
 export function App() {
   const {
     state,
     setMode,
     setSelectedAgeGroup,
+    setTeenBoardDeck,
     toggleSoundMuted,
     recordQuizAnswer,
+    recordTieBreakerAnswer,
     setPracticalAgeGroup,
     setTimerDuration,
     resetActiveQuizBoard,
@@ -30,11 +34,22 @@ export function App() {
   const [activeQuestionId, setActiveQuestionId] = useState<number | null>(null);
   const [isResetModalOpen, setIsResetModalOpen] = useState(false);
 
+  const isTeenTieBreaker =
+    state.selectedAgeGroup === '13-19' && state.teenBoardDeck === 'tiebreaker';
+
   const activeQuestions = useMemo(() => {
     if (state.selectedAgeGroup === '9-12') return juniorQuestions;
-    if (state.selectedAgeGroup === '13-19') return teenQuestions;
+    if (state.selectedAgeGroup === '13-19') {
+      return state.teenBoardDeck === 'tiebreaker' ? teenTieBreakerQuestions : teenQuestions;
+    }
     return [];
-  }, [state.selectedAgeGroup]);
+  }, [state.selectedAgeGroup, state.teenBoardDeck]);
+
+  const activeProgress = useMemo(() => {
+    if (!state.selectedAgeGroup) return {};
+    if (isTeenTieBreaker) return state.tieBreakerProgress;
+    return state.quizProgress[state.selectedAgeGroup];
+  }, [state.selectedAgeGroup, isTeenTieBreaker, state.tieBreakerProgress, state.quizProgress]);
 
   const activeQuestion = useMemo(
     () => activeQuestions.find((q) => q.id === activeQuestionId) ?? null,
@@ -52,6 +67,10 @@ export function App() {
 
   const handleSubmitQuestionAnswer = (selectedOption: OptionKey, isCorrect: boolean) => {
     if (!state.selectedAgeGroup || !activeQuestion) return;
+    if (isTeenTieBreaker) {
+      recordTieBreakerAnswer(activeQuestion.id, selectedOption, isCorrect);
+      return;
+    }
     recordQuizAnswer(state.selectedAgeGroup, activeQuestion.id, selectedOption, isCorrect);
   };
 
@@ -63,6 +82,11 @@ export function App() {
   const handleSwitchAgeGroup = () => {
     setActiveQuestionId(null);
     setSelectedAgeGroup(null);
+  };
+
+  const handleSwitchTeenDeck = (deck: TeenBoardDeck) => {
+    setActiveQuestionId(null);
+    setTeenBoardDeck(deck);
   };
 
   return (
@@ -83,15 +107,21 @@ export function App() {
           state.selectedAgeGroup === null ? (
             <AgeCategorySelector
               juniorProgress={state.quizProgress['9-12']}
+              juniorTotal={juniorQuestions.length}
               teenProgress={state.quizProgress['13-19']}
+              teenTotal={teenQuestions.length}
+              tieBreakerProgress={state.tieBreakerProgress}
+              tieBreakerTotal={teenTieBreakerQuestions.length}
               onSelectAgeGroup={(group) => setSelectedAgeGroup(group)}
             />
           ) : (
             <QuizBoard
               ageGroup={state.selectedAgeGroup}
+              teenDeck={state.teenBoardDeck}
               questions={activeQuestions}
-              progress={state.quizProgress[state.selectedAgeGroup]}
+              progress={activeProgress}
               onSwitchAgeGroup={handleSwitchAgeGroup}
+              onSwitchTeenDeck={handleSwitchTeenDeck}
               onOpenQuestion={handleOpenQuestion}
             />
           )
@@ -107,10 +137,11 @@ export function App() {
 
       {state.mode === 'quiz' && state.selectedAgeGroup && activeQuestion ? (
         <QuestionModal
-          key={`${state.selectedAgeGroup}-${activeQuestion.id}`}
+          key={`${state.selectedAgeGroup}-${isTeenTieBreaker ? 'tb' : 'main'}-${activeQuestion.id}`}
           question={activeQuestion}
           ageGroup={state.selectedAgeGroup}
-          existingResult={state.quizProgress[state.selectedAgeGroup][activeQuestion.id]}
+          isTieBreaker={isTeenTieBreaker}
+          existingResult={activeProgress[activeQuestion.id]}
           onSubmitAnswer={handleSubmitQuestionAnswer}
           onClose={handleCloseQuestion}
         />
@@ -120,12 +151,17 @@ export function App() {
         isOpen={isResetModalOpen}
         mode={state.mode}
         activeAgeGroup={state.selectedAgeGroup}
+        teenBoardDeck={state.teenBoardDeck}
         juniorCompleted={Object.keys(state.quizProgress['9-12']).length}
+        juniorTotal={juniorQuestions.length}
         teenCompleted={Object.keys(state.quizProgress['13-19']).length}
+        teenTotal={teenQuestions.length}
+        tieBreakerCompleted={Object.keys(state.tieBreakerProgress).length}
+        tieBreakerTotal={teenTieBreakerQuestions.length}
         onCancel={() => setIsResetModalOpen(false)}
-        onResetActiveBoard={(group) => {
+        onResetActiveBoard={(group, deck) => {
           setActiveQuestionId(null);
-          resetActiveQuizBoard(group);
+          resetActiveQuizBoard(group, deck);
         }}
         onResetAll={() => {
           setActiveQuestionId(null);

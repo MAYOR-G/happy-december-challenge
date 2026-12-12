@@ -508,5 +508,345 @@
     "correctAnswerText": "It uses AI recommendations based on what you watched before",
     "reinforcingFact": "Behind the scenes, AI recommendation systems look at videos you liked earlier to suggest similar ones.",
     "wrongFeedback": "Behind the scenes, AI recommendation systems look at videos you liked earlier to suggest similar ones."
+  },
+  {
+    "id": 31,
+    "part": "Apps, Devices & Digital Safety",
+    "category": "School & Productivity",
+    "iconKey": "presentation",
+    "question": "Which Microsoft app is used to create colorful presentation slideshows for school projects?",
+    "options": {
+      "A": "Microsoft Excel",
+      "B": "Microsoft PowerPoint",
+      "C": "Notepad",
+      "D": "Calculator"
+    },
+    "correctOption": "B",
+    "correctAnswerText": "Microsoft PowerPoint",
+    "reinforcingFact": "Microsoft PowerPoint is used to design slideshows with text, pictures, and animations.",
+    "wrongFeedback": "Not quite! Microsoft PowerPoint is used to design slideshows with text, pictures, and animations."
+  },
+  {
+    "id": 32,
+    "part": "Apps, Devices & Digital Safety",
+    "category": "Web Browsers",
+    "iconKey": "globe",
+    "question": "Which app is a web browser used to open websites and surf the internet?",
+    "options": {
+      "A": "Google Chrome",
+      "B": "Spotify",
+      "C": "WhatsApp",
+      "D": "CapCut"
+    },
+    "correctOption": "A",
+    "correctAnswerText": "Google Chrome",
+    "reinforcingFact": "Google Chrome is a web browser that lets you visit websites on a computer or phone.",
+    "wrongFeedback": "Good try! Google Chrome is a web browser that lets you visit websites on a computer or phone."
+  },
+  {
+    "id": 33,
+    "part": "Apps, Devices & Digital Safety",
+    "category": "Online Search",
+    "iconKey": "search",
+    "question": "Which app or website do people use most often to type a question and search for information across the internet?",
+    "options": {
+      "A": "Netflix",
+      "B": "Minecraft",
+      "C": "Google Search",
+      "D": "Snapchat"
+    },
+    "correctOption": "C",
+    "correctAnswerText": "Google Search",
+    "reinforcingFact": "Google Search helps you look up facts, websites, and answers online.",
+    "wrongFeedback": "Almost! Google Search helps you look up facts, websites, and answers online."
+  },
+  {
+    "id": 34,
+    "part": "Apps, Devices & Digital Safety",
+    "category": "Digital Safety",
+    "iconKey": "shield-check",
+    "question": "Where should you safely download apps on an iPhone or iPad?",
+    "options": {
+      "A": "Random email links",
+      "B": "Apple App Store",
+      "C": "Microsoft Word",
+      "D": "YouTube"
+    },
+    "correctOption": "B",
+    "correctAnswerText": "Apple App Store",
+    "reinforcingFact": "On Apple devices like iPhones and iPads, apps should be downloaded from the official Apple App Store.",
+    "wrongFeedback": "Safety first! On Apple devices like iPhones and iPads, apps should be downloaded from the official Apple App Store."
+  },
+  {
+    "id": 35,
+    "part": "Apps, Devices & Digital Safety",
+    "category": "Devices & Tech",
+    "iconKey": "bluetooth",
+    "question": "Which wireless technology lets you connect wireless headphones or a speaker to your phone without cables?",
+    "options": {
+      "A": "Bluetooth",
+      "B": "HDMI",
+      "C": "USB",
+      "D": "Print"
+    },
+    "correctOption": "A",
+    "correctAnswerText": "Bluetooth",
+    "reinforcingFact": "Bluetooth connects nearby devices like wireless earbuds and speakers without any wires.",
+    "wrongFeedback": "Not quite! Bluetooth connects nearby devices like wireless earbuds and speakers without any wires."
+  },
+  {
+    "id": 36,
+    "part": "Apps, Devices & Digital Safety",
+    "category": "Devices & Tech",
+    "iconKey": "wifi",
+    "question": "What allows laptops, tablets, and phones at home or school to connect to the internet without cables?",
+    "options": {
+      "A": "Flashlight",
+      "B": "Wi-Fi",
+      "C": "Airplane Mode",
+      "D": "Screen Brightness"
+    },
+    "correctOption": "B",
+    "correctAnswerText": "Wi-Fi",
+    "reinforcingFact": "Wi-Fi is the wireless signal that connects your devices to the internet.",
+    "wrongFeedback": "Good guess, but Wi-Fi is the wireless signal that connects your devices to the internet."
+  },
+  {
+    "id": 37,
+    "part": "Apps, Devices & Digital Safety",
+    "category": "Creative Gaming",
+    "iconKey": "gamepad-2",
+    "question": "Which popular online game platform lets kids play millions of mini-games and build their own games?",
+    "options": {
+      "A": "LinkedIn",
+      "B": "Roblox",
+      "C": "Google Docs",
+      "D": "Zoom"
+    },
+    "correctOption": "B",
+    "correctAnswerText": "Roblox",
+    "reinforcingFact": "Roblox is a gaming platform where players explore and create games with friends.",
+    "wrongFeedback": "Almost! Roblox is a gaming platform where players explore and create games with friends."
+  },
+  {
+    "id": 38,
+    "part": "Apps, Devices & Digital Safety",
+    "category": "Language & Learning",
+    "iconKey": "languages",
+    "question": "Which Google app helps you translate words and sentences from English into Yoruba, French, or Spanish?",
+    "options": {
+      "A": "Google Translate",
+      "B": "Google Maps",
+      "C": "Google Sheets",
+      "D": "Google Meet"
+    },
+    "correctOption": "A",
+    "correctAnswerText": "Google Translate",
+    "reinforcingFact": "Google Translate converts text and speech from one language into another.",
+    "wrongFeedback": "Not that one! Google Translate converts text and speech from one language into another."
+  },
+  {
+    "id": 39,
+    "part": "Apps, Devices & Digital Safety",
+    "category": "Music & Audio",
+    "iconKey": "music",
+    "question": "Which app can listen to a song playing in a room and tell you its title and artist?",
+    "options": {
+      "A": "Calculator",
+      "B": "Pinterest",
+      "C": "Gmail",
+      "D": "Shazam"
+    },
+    "correctOption": "D",
+    "correctAnswerText": "Shazam",
+    "reinforcingFact": "Shazam listens to music playing nearby and identifies the exact song name and artist.",
+    "wrongFeedback": "Good try! Shazam listens to music playing nearby and identifies the exact song name and artist."
+  },
+  {
+    "id": 40,
+    "part": "Apps, Devices & Digital Safety",
+    "category": "App Identification",
+    "iconKey": "send",
+    "question": "Which messaging app has a blue circle icon with a white paper airplane inside?",
+    "options": {
+      "A": "WhatsApp",
+      "B": "Telegram",
+      "C": "Spotify",
+      "D": "YouTube"
+    },
+    "correctOption": "B",
+    "correctAnswerText": "Telegram",
+    "reinforcingFact": "Telegram is the chat app with the white paper airplane icon.",
+    "wrongFeedback": "Close! Telegram is the chat app with the white paper airplane icon."
+  },
+  {
+    "id": 41,
+    "part": "Apps, Devices & Digital Safety",
+    "category": "Everyday Apps",
+    "iconKey": "car",
+    "question": "Which type of app includes Bolt and Uber?",
+    "options": {
+      "A": "Ride-hailing and transport apps",
+      "B": "Photo editing apps",
+      "C": "Music apps",
+      "D": "Math games"
+    },
+    "correctOption": "A",
+    "correctAnswerText": "Ride-hailing and transport apps",
+    "reinforcingFact": "Apps like Bolt and Uber are ride-hailing apps used to book car rides from your phone.",
+    "wrongFeedback": "Not quite! Apps like Bolt and Uber are ride-hailing apps used to book car rides from your phone."
+  },
+  {
+    "id": 42,
+    "part": "Apps, Devices & Digital Safety",
+    "category": "Cloud Storage",
+    "iconKey": "image",
+    "question": "Which app automatically organizes and backs up all the pictures and videos you take on your phone?",
+    "options": {
+      "A": "Microsoft Excel",
+      "B": "Duolingo",
+      "C": "Google Photos",
+      "D": "Kahoot!"
+    },
+    "correctOption": "C",
+    "correctAnswerText": "Google Photos",
+    "reinforcingFact": "Google Photos stores and organizes your pictures and videos safely in the cloud.",
+    "wrongFeedback": "Almost! Google Photos stores and organizes your pictures and videos safely in the cloud."
+  },
+  {
+    "id": 43,
+    "part": "Apps, Devices & Digital Safety",
+    "category": "Digital Safety",
+    "iconKey": "lock",
+    "question": "Which of these is the strongest, safest password for an app account?",
+    "options": {
+      "A": "123456",
+      "B": "Tiger#92Moon!",
+      "C": "password",
+      "D": "abcdef"
+    },
+    "correctOption": "B",
+    "correctAnswerText": "Tiger#92Moon!",
+    "reinforcingFact": "Strong passwords mix uppercase letters, lowercase letters, numbers, and symbols like Tiger#92Moon!.",
+    "wrongFeedback": "Good security tip: strong passwords mix uppercase letters, lowercase letters, numbers, and symbols like Tiger#92Moon!."
+  },
+  {
+    "id": 44,
+    "part": "Apps, Devices & Digital Safety",
+    "category": "Design & Creativity",
+    "iconKey": "bookmark",
+    "question": "Which app works like a digital pinboard where you can save drawing ideas, crafts, and hairstyles?",
+    "options": {
+      "A": "Pinterest",
+      "B": "Zoom",
+      "C": "Spotify",
+      "D": "WhatsApp"
+    },
+    "correctOption": "A",
+    "correctAnswerText": "Pinterest",
+    "reinforcingFact": "Pinterest lets you search for and save creative ideas onto visual boards.",
+    "wrongFeedback": "Not quite! Pinterest lets you search for and save creative ideas onto visual boards."
+  },
+  {
+    "id": 45,
+    "part": "Kid-Friendly AI & Smart Tech",
+    "category": "AI in Everyday Life",
+    "iconKey": "car",
+    "question": "How do self-driving (autonomous) cars use AI on the road?",
+    "options": {
+      "A": "To play loud music",
+      "B": "To detect lanes, traffic lights, and people using cameras and sensors",
+      "C": "To wash the windows",
+      "D": "To pump fuel automatically"
+    },
+    "correctOption": "B",
+    "correctAnswerText": "To detect lanes, traffic lights, and people using cameras and sensors",
+    "reinforcingFact": "Self-driving cars use AI with cameras and sensors to see the road and avoid obstacles.",
+    "wrongFeedback": "Good try! Self-driving cars use AI with cameras and sensors to see the road and avoid obstacles."
+  },
+  {
+    "id": 46,
+    "part": "Kid-Friendly AI & Smart Tech",
+    "category": "AI Speech & Voice",
+    "iconKey": "mic",
+    "question": "When you speak into a phone's microphone and it automatically types your words onto the screen, what AI feature is working?",
+    "options": {
+      "A": "Photo filter",
+      "B": "Speech-to-text (voice recognition)",
+      "C": "Screen lock",
+      "D": "Battery saver"
+    },
+    "correctOption": "B",
+    "correctAnswerText": "Speech-to-text (voice recognition)",
+    "reinforcingFact": "Speech-to-text AI listens to your spoken voice and converts it into written words.",
+    "wrongFeedback": "Almost! Speech-to-text AI listens to your spoken voice and converts it into written words."
+  },
+  {
+    "id": 47,
+    "part": "Kid-Friendly AI & Smart Tech",
+    "category": "AI Speech & Voice",
+    "iconKey": "tv",
+    "question": "How does YouTube automatically create subtitles (captions) for videos when someone speaks?",
+    "options": {
+      "A": "Using AI that listens to speech and turns it into text",
+      "B": "Someone types live behind every screen",
+      "C": "By guessing random letters",
+      "D": "Using a calculator"
+    },
+    "correctOption": "A",
+    "correctAnswerText": "Using AI that listens to speech and turns it into text",
+    "reinforcingFact": "YouTube uses AI speech recognition to generate captions automatically.",
+    "wrongFeedback": "Not quite! YouTube uses AI speech recognition to generate captions automatically."
+  },
+  {
+    "id": 48,
+    "part": "Kid-Friendly AI & Smart Tech",
+    "category": "AI & AR Filters",
+    "iconKey": "scan-face",
+    "question": "What technology lets Snapchat or Instagram place digital sunglasses or puppy ears onto your moving face in real time?",
+    "options": {
+      "A": "Microsoft Word",
+      "B": "AI face-tracking and Augmented Reality (AR) filters",
+      "C": "Google Drive",
+      "D": "Email"
+    },
+    "correctOption": "B",
+    "correctAnswerText": "AI face-tracking and Augmented Reality (AR) filters",
+    "reinforcingFact": "AI face-tracking finds your eyes, nose, and mouth so fun AR filters move along with your face.",
+    "wrongFeedback": "Close! AI face-tracking finds your eyes, nose, and mouth so fun AR filters move along with your face."
+  },
+  {
+    "id": 49,
+    "part": "Kid-Friendly AI & Smart Tech",
+    "category": "Understanding AI",
+    "iconKey": "bot",
+    "question": "Which statement about AI chatbots is true?",
+    "options": {
+      "A": "AI chatbots are alive and have real human feelings",
+      "B": "AI chatbots eat food",
+      "C": "AI chatbots are computer programs and do not have real feelings",
+      "D": "AI chatbots live inside your phone battery"
+    },
+    "correctOption": "C",
+    "correctAnswerText": "AI chatbots are computer programs and do not have real feelings",
+    "reinforcingFact": "Even when AI sounds friendly, it is a computer program with no real human feelings or thoughts.",
+    "wrongFeedback": "Remember: even when AI sounds friendly, it is a computer program with no real human feelings or thoughts."
+  },
+  {
+    "id": 50,
+    "part": "Kid-Friendly AI & Smart Tech",
+    "category": "Smart Devices",
+    "iconKey": "speaker",
+    "question": "Which smart device uses AI to play music, set timers, and answer spoken questions in a room?",
+    "options": {
+      "A": "A smart speaker (like Amazon Alexa or Google Nest)",
+      "B": "A regular wall clock",
+      "C": "A USB flash drive",
+      "D": "A paper notebook"
+    },
+    "correctOption": "A",
+    "correctAnswerText": "A smart speaker (like Amazon Alexa or Google Nest)",
+    "reinforcingFact": "Smart speakers use built-in AI voice assistants to respond when you speak to them.",
+    "wrongFeedback": "Not quite! Smart speakers use built-in AI voice assistants to respond when you speak to them."
   }
 ]

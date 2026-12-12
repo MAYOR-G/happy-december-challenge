@@ -1,15 +1,20 @@
 import { useEffect, useRef } from 'react';
 import { AlertTriangle, RotateCcw, X } from 'lucide-react';
-import type { AgeGroupId, AppMode } from '../types/challenge';
+import type { AgeGroupId, AppMode, TeenBoardDeck } from '../types/challenge';
 
 interface ResetConfirmModalProps {
   isOpen: boolean;
   mode: AppMode;
   activeAgeGroup: AgeGroupId | null;
+  teenBoardDeck: TeenBoardDeck;
   juniorCompleted: number;
+  juniorTotal: number;
   teenCompleted: number;
+  teenTotal: number;
+  tieBreakerCompleted: number;
+  tieBreakerTotal: number;
   onCancel: () => void;
-  onResetActiveBoard: (ageGroup: AgeGroupId) => void;
+  onResetActiveBoard: (ageGroup: AgeGroupId, deck: TeenBoardDeck) => void;
   onResetAll: () => void;
 }
 
@@ -17,8 +22,13 @@ export function ResetConfirmModal({
   isOpen,
   mode,
   activeAgeGroup,
+  teenBoardDeck,
   juniorCompleted,
+  juniorTotal,
   teenCompleted,
+  teenTotal,
+  tieBreakerCompleted,
+  tieBreakerTotal,
   onCancel,
   onResetActiveBoard,
   onResetAll,
@@ -40,12 +50,15 @@ export function ResetConfirmModal({
 
   if (!isOpen) return null;
 
+  const isTeenTieBreaker = activeAgeGroup === '13-19' && teenBoardDeck === 'tiebreaker';
   const activeBoardCount =
     activeAgeGroup === '9-12'
       ? juniorCompleted
-      : activeAgeGroup === '13-19'
-        ? teenCompleted
-        : 0;
+      : isTeenTieBreaker
+        ? tieBreakerCompleted
+        : activeAgeGroup === '13-19'
+          ? teenCompleted
+          : 0;
 
   return (
     <div
@@ -82,17 +95,23 @@ export function ResetConfirmModal({
           </button>
         </div>
 
-        <div className="mt-5 grid grid-cols-2 gap-3 rounded-xl border border-white/10 bg-[#0B132B] p-4 text-center">
+        <div className="mt-5 grid grid-cols-3 gap-3 rounded-xl border border-white/10 bg-[#0B132B] p-4 text-center">
           <div>
             <div className="text-xs font-semibold text-slate-400">Ages 9–12</div>
             <div className="font-display mt-1 text-xl font-bold tabular-nums text-amber-300">
-              {juniorCompleted} / 30
+              {juniorCompleted} / {juniorTotal}
             </div>
           </div>
-          <div className="border-l border-white/10">
+          <div className="border-x border-white/10">
             <div className="text-xs font-semibold text-slate-400">Ages 13–19</div>
             <div className="font-display mt-1 text-xl font-bold tabular-nums text-cyan-300">
-              {teenCompleted} / 30
+              {teenCompleted} / {teenTotal}
+            </div>
+          </div>
+          <div>
+            <div className="text-xs font-semibold text-slate-400">Tie-Breaker</div>
+            <div className="font-display mt-1 text-xl font-bold tabular-nums text-amber-200">
+              {tieBreakerCompleted} / {tieBreakerTotal}
             </div>
           </div>
         </div>
@@ -106,15 +125,16 @@ export function ResetConfirmModal({
             <button
               type="button"
               onClick={() => {
-                onResetActiveBoard(activeAgeGroup);
+                onResetActiveBoard(activeAgeGroup, isTeenTieBreaker ? 'tiebreaker' : 'main');
                 onCancel();
               }}
               className="flex w-full items-center justify-center gap-2 rounded-xl border border-amber-400/40 bg-[#0B132B] px-5 py-3 text-base font-semibold text-amber-200 transition-colors hover:bg-amber-400/15 hover:text-white"
             >
               <RotateCcw className="h-4 w-4" />
               <span>
-                Reset Only Ages {activeAgeGroup === '9-12' ? '9–12' : '13–19'} Board (
-                {activeBoardCount} played)
+                {isTeenTieBreaker
+                  ? `Reset Only Tie-Breaker Deck (${activeBoardCount} played)`
+                  : `Reset Only Ages ${activeAgeGroup === '9-12' ? '9–12' : '13–19'} Board (${activeBoardCount} played)`}
               </span>
             </button>
           ) : null}
